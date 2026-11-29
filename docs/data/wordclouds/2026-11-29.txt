@@ -1,9 +1,14 @@
 agenda
+brass
 fire
 hero
 hidden
+hide
 invader
 invader's
 mask
+missing
 narrative
+orchestra
+song
 welcome
