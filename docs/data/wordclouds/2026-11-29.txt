@@ -1,5 +1,9 @@
+agenda
 fire
 hero
+hidden
+invader
 invader's
 mask
 narrative
+welcome
