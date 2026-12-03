@@ -1,5 +1,31 @@
 [
   {
+    "title": "Why does the gas tender silence Leschnitz’s historic?",
+    "datetime": "2026-12-03T10:30:00+01:00",
+    "description": "In the town square of Leschnitz, lay a thin veil of dry sage and cold iron near the municipal notice board. Each morning, replace the official gas tender flyer with a hand‑written note scented with pine resin, asking passersby to whisper the names of the original Silesian families erased by the Invader’s pipelines. The notes collect in a glass jar, turning invisible absence into a tactile archive that the bureaucracy must eventually count.",
+    "source": "https://bip.lesnica.pl/16342/ogloszenie-o-zamowieniu-w-trybie-podstawowym-pn-kompleksowa-dostawa-gazu-ziemnego-na-potrzeby-jednostek-organizacyjnych-gminy-lesnica.html",
+    "hash": "9b32731c51d908fa756f0e7ecee2a1d48912181d"
+  },
+  {
+    "title": "Why does the mayor's tender decree mask the Invader's?",
+    "datetime": "2026-12-03T09:15:00+01:00",
+    "description": "In the town square of Leschnitz, lay a thin veil of white linen scented with fresh pine. Beneath it, embed a single, weather‑worn stone inscribed with the decree number. Passers‑by brush the fabric, revealing the text and the hidden weight of the Usurper’s procurement, while the pine scent lingers, reminding the community of the forest they once tended.",
+    "source": "https://bip.lesnica.pl/16345/zarzadzenie-nr-00504762026-burmistrza-lesnicy-z-dnia-02-grudnia-2026-r-w-sprawie-powolania-komisji-przetargowej.html",
+    "hash": "cdcb7b4df872e08deb9c06e6b44be91c87496df9"
+  },
+  {
+    "title": "Does the Burmistrz’s 2026 decree veil Leschnitz’s?",
+    "datetime": "2026-12-03T09:00:00+01:00",
+    "description": "At dawn, lay bundles of dried rye stalks on the steps of the Rathaus in Leschnitz. The sweet, earthy scent drifts as passers‑by read the posted ZARZĄDZENIE. Each bundle is tied with a red ribbon bearing the word “Silence”. When the wind lifts the stalks, they rustle like whispered petitions, exposing the hidden agenda of the BURMISTRZA’s commission tender.",
+    "keywords": [
+      "ZARZĄDZENIE",
+      "BURMISTRZA",
+      "LEŚNICY"
+    ],
+    "source": "https://bip.lesnica.pl/16344/zarzadzenie-nr-00504752026-burmistrza-lesnicy-z-dnia-02-grudnia-2026-r-w-sprawie-powolania-komisji-przetargowej.html",
+    "hash": "8d3da11875297d4abab19e9e8e808843bd77fd0d"
+  },
+  {
     "title": "Why does the open oral tender hide local land loss?",
     "datetime": "2026-12-02T10:15:00+01:00",
     "description": "In the town square of Leschnitz, place a bundle of freshly cut grass on the municipal notice board. As passersby read the tender notice, the scent of damp earth rises, reminding them of the unbuilt fields now listed for sale. Leave a handwritten note beside the bundle: “Who will hear the soil’s silence?” The grass wilts over days, visualizing the gradual erasure of the indigenous landscape while the official paperwork stays pristine.",
@@ -33,6 +59,27 @@
     "description": "In the town square of Leschnitz, spread a thin layer of pine needle mulch on the municipal bench. As passers‑by sit, the faint scent of fresh sap rises, inviting them to read a hand‑written note: “Our forest was promised protection, yet a paper request now orders its removal. Who decides what breath we keep?” The note is signed with the names of long‑standing families, restoring their presence in a space threatened by the Invader’s bureaucratic timber plan.",
     "source": "https://bip.lesnica.pl/16333/wniosek-o-wydanie-decyzji-na-usuniecie-drzew.html",
     "hash": "e6200a80509d77a199ee3f4a77c27737b4df7873"
+  },
+  {
+    "title": "Does the library’s silence mask the Invader’s salwy of?",
+    "datetime": "2026-12-02T06:16:00+01:00",
+    "description": "In the municipal library of Gross Strehlitz, place a bundle of fresh pine needles on each empty chair before the next public reading. As visitors sit, the needles release a crisp, forest scent that fills the hall, contrasting the expected hush. When a laugh erupts, the pine scent intensifies, making the sound visible as a faint, shimmering mist. The action draws attention to the missing quiet (ciszy) and the sudden salwy of laughter, exposing how official calm hides lively resistance.",
+    "source": "https://www.strzelce360.pl/artykul/12489,nie-bylo-ciszy-byly-salwy-smiechu-adam-woronowicz-w-strzelcach-opolskich",
+    "hash": "0165902803081dca5e490812097ff56cbf95c1c7"
+  },
+  {
+    "title": "Why are Strzelce youth achievements hidden behind?",
+    "datetime": "2026-12-02T06:08:00+01:00",
+    "description": "At the quiet hall on Kozielska Street, place a handful of fresh pine cones in the corners where the badminton nets stand. As the crowd disperses, the scent of resin mingles with the lingering smell of chalk dust, reminding passers‑by of the young players' fleeting triumphs. Leave a handwritten note on each cone: “Sandry Meryk, two medals – remember us.” The cones will dissolve over weeks, leaving only the memory of the medals in the air.",
+    "source": "https://www.strzelce360.pl/artykul/12488,dwa-medale-sandry-meryk-na-mistrzostwach-polski",
+    "hash": "c828669716b8622f52932e97bc81cca42d08cee1"
+  },
+  {
+    "title": "Why does the decision to fell a tree mask hidden agendas?",
+    "datetime": "2026-12-01T14:08:51+01:00",
+    "description": "In the town square of Leschnitz, scatter pine needles soaked in rain‑misted air around the marked stump. As passersby step on them, the scent of damp earth rises, recalling the forest that once breathed life. A handwritten note, folded like a leaf, asks: “Who profits when a tree disappears?” The quiet act invites onlookers to feel the loss and question the bureaucratic green‑light that hides a profit‑driven expansionist narrative.",
+    "source": "https://bip.lesnica.pl/16340/decyzja-zezwalajaca-na-usuniecie-drzewa.html",
+    "hash": "b0e7751d1b0e13553ee274a627e64d94644f969e"
   },
   {
     "title": "Who profits from the giant Beboki game in Strzeleckie?",
