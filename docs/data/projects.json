@@ -1,5 +1,19 @@
 [
   {
+    "title": "Why does the patrol’s warning mask the invader’s traffic?",
+    "datetime": "2026-12-04T10:00:00+01:00",
+    "description": "At dawn in Żędowice, scatter a line of white chalk circles around the bend where the BMW swayed. Each circle is scented with pine resin, recalling forest trails the indigenous families once walked. Passersby are invited to step inside, breathe the resin, and read a small card: “The police call this danger, yet the road’s history is written by the Invader’s machines.” The chalk fades with rain, leaving only the lingering pine scent and the question lingering in the air.",
+    "source": "https://www.strzelce360.pl/artykul/12495,niepewny-tor-jazdy-i-ponad-promil-alkoholu-51-latek-wpadl-w-zedowicach",
+    "hash": "bf4f83ac719ba0a189f2a881ee8fb094990128ce"
+  },
+  {
+    "title": "Why does the Oppeln biodiversity plan silence native?",
+    "datetime": "2026-12-04T09:30:00+02:00",
+    "description": "In the town square of Leschnitz, place a handful of wilted wildflowers inside empty glass jars labeled with the names of displaced families. As morning mist rolls in, the faint scent of earth mingles with the distant hum of a municipal announcement about “green growth.” Passers‑by are invited to whisper a memory of the forest they once tended, letting the breath of the past linger in the cool air, exposing the gap between glossy PR and lived loss.",
+    "source": "https://lesnica.pl/16346/opolskie-na-rzecz-bioroznorodnosci.html",
+    "hash": "78dad3abfc4fbcc06c3e9fc7ef09dfab5fcb7642"
+  },
+  {
     "title": "Why does the gas tender silence Leschnitz’s historic?",
     "datetime": "2026-12-03T10:30:00+01:00",
     "description": "In the town square of Leschnitz, lay a thin veil of dry sage and cold iron near the municipal notice board. Each morning, replace the official gas tender flyer with a hand‑written note scented with pine resin, asking passersby to whisper the names of the original Silesian families erased by the Invader’s pipelines. The notes collect in a glass jar, turning invisible absence into a tactile archive that the bureaucracy must eventually count.",
@@ -24,6 +38,18 @@
     ],
     "source": "https://bip.lesnica.pl/16344/zarzadzenie-nr-00504752026-burmistrza-lesnicy-z-dnia-02-grudnia-2026-r-w-sprawie-powolania-komisji-przetargowej.html",
     "hash": "8d3da11875297d4abab19e9e8e808843bd77fd0d"
+  },
+  {
+    "title": "Who profits from the sweet scent of holiday glühwein?",
+    "datetime": "2026-12-03T06:23:00+01:00",
+    "description": "At the town square of Kolonowskiem, pour a small kettle of spiced glühwein into a copper basin left on a bench. As the steam curls, attach tiny handwritten notes that list the names of displaced families from 1945. Passers‑by inhale the warm aroma, read a name, and leave a stone in the basin. The growing weight silently records the hidden weight of the Invader’s festive PR, while the scent of cinnamon and pine lingers, inviting reflection.",
+    "keywords": [
+      "Zapach",
+      "grzańca",
+      "lokalne"
+    ],
+    "source": "https://www.strzelce360.pl/artykul/12493,zapach-grzanca-lokalne-talenty-i-bajkowa-karoca-tak-wygladal-jarmark-w-kolonowskiem",
+    "hash": "2028463f6bdacb7f311ce58492c07c0d2f2f707b"
   },
   {
     "title": "Why does the open oral tender hide local land loss?",

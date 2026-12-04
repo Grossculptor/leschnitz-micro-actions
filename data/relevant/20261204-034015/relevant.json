@@ -1,0 +1,45 @@
+[
+  {
+    "source": "https://falling-bush-1efa.thedatasculptor.workers.dev/",
+    "link": "https://lesnica.pl/16346/opolskie-na-rzecz-bioroznorodnosci.html",
+    "title": "Opolskie na rzecz bioróżnorodności",
+    "summary": "Opolskie na rzecz bioróżnorodności",
+    "content": "Opolskie na rzecz bioróżnorodności",
+    "published": "2026-12-02T12:00:00+00:00",
+    "id": "78dad3abfc4fbcc06c3e9fc7ef09dfab5fcb7642",
+    "preselect": true,
+    "places_german": [
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12495,niepewny-tor-jazdy-i-ponad-promil-alkoholu-51-latek-wpadl-w-zedowicach",
+    "title": "Niepewny tor jazdy i ponad promil alkoholu. 51-latek wpadł w Żędowicach",
+    "summary": "Niepokojący tor jazdy kierującego BMW zwrócił uwagę policjantów patrolujących Żędowice. Zatrzymany do kontroli 51-latek wydmuchał ponad promil. Policja apeluje.",
+    "content": "Niepokojący tor jazdy kierującego BMW zwrócił uwagę policjantów patrolujących Żędowice. Zatrzymany do kontroli 51-latek wydmuchał ponad promil. Policja apeluje.",
+    "published": "2026-12-03T19:41:00+01:00",
+    "id": "bf4f83ac719ba0a189f2a881ee8fb094990128ce",
+    "preselect": true,
+    "places_german": [
+      "Sedwitz"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12493,zapach-grzanca-lokalne-talenty-i-bajkowa-karoca-tak-wygladal-jarmark-w-kolonowskiem",
+    "title": "Zapach grzańca, lokalne talenty i bajkowa karoca. Tak wyglądał jarmark w Kolonowskiem",
+    "summary": "Jak co roku, w pierwszą niedzielę Adwentu w Kolonowskiem odbył się tradycyjny Jarmark Bożonarodzeniowy.",
+    "content": "Jak co roku, w pierwszą niedzielę Adwentu w Kolonowskiem odbył się tradycyjny Jarmark Bożonarodzeniowy.",
+    "published": "2026-12-03T06:23:00+01:00",
+    "id": "2028463f6bdacb7f311ce58492c07c0d2f2f707b",
+    "preselect": true,
+    "places_german": [
+      "Kolonowitz",
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  }
+]
