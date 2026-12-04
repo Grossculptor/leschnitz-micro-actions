@@ -1,18 +1,18 @@
 {
-  "finished_at": "2026-12-04T03:40:44.448199+00:00",
+  "finished_at": "2026-12-04T14:08:29.497254+00:00",
   "model": "openai/gpt-oss-120b",
   "validation_mode": "shadow",
   "feeds": 5,
-  "scraped": 26,
-  "preselected": 19,
-  "relevant": 3,
+  "scraped": 36,
+  "preselected": 29,
+  "relevant": 14,
   "classified_by_heuristic": 0,
-  "generated_ok": 3,
-  "added_to_site": 3,
+  "generated_ok": 14,
+  "added_to_site": 14,
   "duplicates_skipped": 0,
   "quarantined_this_run": 0,
   "awaiting_retry": 0,
   "suppressed_total": 894,
-  "total_items": 3452,
-  "newest_item": "2026-12-04T10:00:00+01:00"
+  "total_items": 3466,
+  "newest_item": "2026-12-04T15:00:00+01:00"
 }
