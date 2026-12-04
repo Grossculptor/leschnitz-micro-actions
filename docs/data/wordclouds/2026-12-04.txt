@@ -11,6 +11,7 @@ cuts
 delivery
 fee
 festive
+fire
 fiscal
 forgotten
 fund
@@ -27,6 +28,7 @@ lease
 leschnitz
 leschnitz's
 list
+local
 mask
 miners
 mobility
@@ -45,6 +47,7 @@ profit
 profits
 protocol
 repeat
+response
 same
 script
 settler's
