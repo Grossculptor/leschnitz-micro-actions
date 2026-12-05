@@ -1,7 +1,13 @@
 aed
 castle
+ghost
+goals
 green
+hidden
+hide
 identity
+imielnitz
+invader's
 leschnitz
 linger
 market
@@ -13,3 +19,8 @@ playful
 power
 rebuilt
 regional
+revenue
+rise
+silence
+station
+tax
