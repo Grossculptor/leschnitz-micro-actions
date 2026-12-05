@@ -17,6 +17,7 @@ forgotten
 fund
 funds
 gas
+handover
 hidden
 hide
 historic
@@ -54,6 +55,7 @@ settler's
 silence
 silent
 sparkle
+staffing
 strzelec
 traffic
 uplift

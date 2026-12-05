@@ -1,11 +1,15 @@
 burmistrz
 decree
 gas
+giants
+glorify
 glühwein
 historic
 holiday
 invader's
+jubilee
 leschnitz
+local
 mask
 mayor's
 profits
@@ -13,4 +17,6 @@ scent
 silence
 sweet
 tender
+tourist
 veil
+while
