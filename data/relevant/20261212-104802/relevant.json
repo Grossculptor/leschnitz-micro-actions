@@ -1,0 +1,30 @@
+[
+  {
+    "source": "https://nto.pl/rss/nowatrybunaopolska.xml",
+    "link": "https://nto.pl/10-najlepszych-atrakcji-opolszczyzny-wedlug-google-zgadzacie-sie/ar/c1-15126559",
+    "title": "10 najlepszych atrakcji Opolszczyzny według Google. Zgadzacie się?",
+    "summary": "Google wybrał listę najczęściej wyszukiwanych atrakcji Opolszczyzny w wyszukiwarce. Jest kilka zaskoczeń. Zgadzacie się z tym rankingiem? Jakie są największe atrakcje Śląska Opolskiego? Sami zobaczcie.",
+    "content": "Google wybrał listę najczęściej wyszukiwanych atrakcji Opolszczyzny w wyszukiwarce. Jest kilka zaskoczeń. Zgadzacie się z tym rankingiem? Jakie są największe atrakcje Śląska Opolskiego? Sami zobaczcie.",
+    "published": "2026-12-11T05:05:00+01:00",
+    "id": "ae956cb31ce574d39b5389451a1dac9e2a5842d0",
+    "preselect": true,
+    "places_german": [
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12526,mieszkancy-gminy-kolonowskie-musza-przygotowac-sie-na-podwyzki",
+    "title": "Mieszkańcy gminy Kolonowskie musza przygotować się na podwyżki",
+    "summary": "Mieszkańcy gminy Kolonowskie muszą przygotować się na wyższe rachunki za wywóz nieczystości. Od 1 stycznia 2027 roku wzrosną stawki opłat za gospodarowanie odpadami komunalnymi.",
+    "content": "Mieszkańcy gminy Kolonowskie muszą przygotować się na wyższe rachunki za wywóz nieczystości. Od 1 stycznia 2027 roku wzrosną stawki opłat za gospodarowanie odpadami komunalnymi.",
+    "published": "2026-12-10T05:41:00+01:00",
+    "id": "5dedf92f4595263f703c99f8c4fe28f2fb70aecb",
+    "preselect": true,
+    "places_german": [
+      "Kolonowskie"
+    ],
+    "classified_by": "llm"
+  }
+]
