@@ -1,0 +1,30 @@
+[
+  {
+    "source": "https://nto.pl/rss/nowatrybunaopolska.xml",
+    "link": "https://nto.pl/zamek-moszna-pod-warstwa-sniegu-wyglada-jak-z-bajki-te-zdjecia-sa-dowodem/ar/c1-15394293",
+    "title": "Zamek Moszna pod warstwą śniegu wygląda jak z bajki. Te zdjęcia są dowodem",
+    "summary": "Warto obejrzeć pałac w Mosznej w zimowej scenerii. Wprawdzie mamy jeszcze kalendarzową jesień, ale aura jest już zimowa. Najpiękniejszy pałac na Opolszczyźnie pokryty śniegiem wygląda magicznie. Sami zresztą zobaczcie.",
+    "content": "Warto obejrzeć pałac w Mosznej w zimowej scenerii. Wprawdzie mamy jeszcze kalendarzową jesień, ale aura jest już zimowa. Najpiękniejszy pałac na Opolszczyźnie pokryty śniegiem wygląda magicznie. Sami zresztą zobaczcie.",
+    "published": "2026-12-14T05:05:02+01:00",
+    "id": "52a258a121fbd8e983e8117e2d477fc2667c2b0f",
+    "preselect": true,
+    "places_german": [
+      "Moszna (Moschnitz)"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12544,niezwykle-znalezisko-w-strzelcach-opolskich-kto-rozwiaze-zagadke-sprzed-150-lat",
+    "title": "Niezwykłe znalezisko w Strzelcach Opolskich. Kto rozwiąże zagadkę sprzed 150 lat?",
+    "summary": "Dla niektórych to tylko pożółkły papier i śmieć, który co najwyżej można oddać na makulaturę. Dla innych stare książki są pamiątkami historii, snującymi opowieść nie tylko o czasach i wydarzeniach, które znajdują się na ich kartach, ale też o losach ludzi z nimi związanych. Tak właśnie pewien nadszarpnięty zębem czasu słownik stał się przyczynkiem do poszukiwań rodziny i próby poznania jej losów. Za wszystkim stoi zaś jeden człowiek – Zbigniew Kucharski.",
+    "content": "Dla niektórych to tylko pożółkły papier i śmieć, który co najwyżej można oddać na makulaturę. Dla innych stare książki są pamiątkami historii, snującymi opowieść nie tylko o czasach i wydarzeniach, które znajdują się na ich kartach, ale też o losach ludzi z nimi związanych. Tak właśnie pewien nadszarpnięty zębem czasu słownik stał się przyczynkiem do poszukiwań rodziny i próby poznania jej losów. Za wszystkim stoi zaś jeden człowiek – Zbigniew Kucharski.",
+    "published": "2026-12-14T06:24:00+01:00",
+    "id": "2cf2de23d125fbe465921595525662e430b91084",
+    "preselect": true,
+    "places_german": [
+      "Gross Strehlitz"
+    ],
+    "classified_by": "llm"
+  }
+]

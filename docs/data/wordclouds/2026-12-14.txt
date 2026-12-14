@@ -1,6 +1,15 @@
+castle
 hide
 ice
+mask
+moszna
 opolskiego
+propaganda
+snowy
 story
+strange
+strzelcach
+tourism
 true
 warning
+znalezisko
