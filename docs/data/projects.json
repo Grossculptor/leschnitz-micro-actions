@@ -1,5 +1,24 @@
 [
   {
+    "title": "Why does the council’s storm eclipse the town budget?",
+    "datetime": "2026-12-17T09:00:00+01:00",
+    "description": "In the town square of Gross Strehlitz, lay a thin veil of white cotton scented with pine sap. As passers‑by pause, they lift the veil to reveal a ledger of the 2027 budget hidden beneath a single, trembling candle. The candle’s smoke curls like the lingering argument between the mayor and former mayor, while the scent of fresh bread from nearby stalls masks the sharp taste of the council’s dismissal of councilor Kolocha.",
+    "source": "https://www.strzelce360.pl/artykul/12552,odwolanie-wazniejsze-od-budzetu-burzliwa-sesja-w-strzelcach-opolskich",
+    "hash": "e0f13762d0ce16b2ed0bf0fe3b88c21e8bfb9884"
+  },
+  {
+    "title": "Why does the road silence the cyclist’s breath?",
+    "datetime": "2026-12-16T15:24:00+01:00",
+    "description": "On 1 Maja, lay a thin veil of winter mist over the asphalt. Place a single, broken bicycle wheel beside a fresh cup of herbal tea on the curb, letting the steam rise like the cyclist’s unspoken sigh. Passersby are invited to press their palms to the cold metal, feeling the absent pulse and recalling the hidden rhythm of the town’s displaced riders.",
+    "keywords": [
+      "rowerzysty",
+      "Strzelcach",
+      "Potrącenie"
+    ],
+    "source": "https://www.strzelce360.pl/artykul/12555,potracenie-rowerzysty-w-strzelcach-opolskich-46-latek-trafil-do-szpitala",
+    "hash": "fa8d9cbe5b0cfc3248785a759819c72c7e86bd52"
+  },
+  {
     "title": "What hidden motive fuels the Invader's banking spend?",
     "datetime": "2026-12-16T10:15:00+01:00",
     "description": "In the courtyard of the Leschnitz Town Hall, scatter loose banknotes scented with pine resin. As passersby step on them, a faint metallic odor rises, echoing the whispered 'Informacja' of the budget. Place a simple wooden sign reading 'Zamawiający: who decides?' and let the rustle of paper reveal the absent voices of the local community, turning the fiscal 'kwocie' into a tactile, lingering reminder of forgotten stewardship.",
@@ -7,11 +26,30 @@
     "hash": "d7e6bfb9b8773ad573b8977601759b6199e4c8a5"
   },
   {
+    "title": "What airborne myths hide Oppeln's 1990s sky view?",
+    "datetime": "2026-12-16T10:00:00+01:00",
+    "description": "In the town square, lay a thin sheet of translucent fabric scented with aged paper and pine. Invite passersby to trace the outline of a 1990s aerial photograph projected onto the fabric, while a low hum of vintage aircraft engines fills the air. As the image fades, ask visitors to whisper what the sky once concealed about the Settler’s promises, letting their breath mingle with the fabric’s faint dust.",
+    "keywords": [
+      "Opole",
+      "latach",
+      "Znaleźliśmy"
+    ],
+    "source": "https://nto.pl/tak-wygladalo-opole-w-latach-90-znalezlismy-w-archiwum-zdjecia-lotnicze/ar/c1-15338698",
+    "hash": "8624b9541c575425487439f2b234b4498b333582"
+  },
+  {
     "title": "Who decides which Oppeln skies are shown and why?",
     "datetime": "2026-12-16T10:00:00+01:00",
     "description": "In the early morning mist of the Oppeln Rynek, lay out large, faded prints of the 1990s aerial shots on the cobblestones. The paper smells of old ink and dust. Passersby are invited to step on the images, feeling the weight of past flights while a volunteer reads aloud the original captions. Each footfall erases a fragment, revealing the empty sky that the Invader once claimed as progress.",
     "source": "https://nto.pl/tak-wygladalo-opole-w-latach-90-znalezlismy-w-archiwum-zdjecia-z-lotu-ptaka/ar/c1-15338698",
     "hash": "21868501cde65a20bb0bdc8bd32e3492688031d7"
+  },
+  {
+    "title": "Why does Centawa’s wellness program hide the Invader’s?",
+    "datetime": "2026-12-16T09:30:00+01:00",
+    "description": "In the frosty square of Centawa, place a row of steaming cups of coffee beside a woven wreath of dried wheat. As passers‑by sip, let the bitter aroma mingle with the faint scent of pine needles, while a quiet voice reads aloud the schedule of the “body‑and‑spirit” class. Each cup is marked with a tiny red thread that, when later collected, reveals how many locals attended versus the official count, exposing the subtle PR promise of wellbeing that masks the Invader’s legacy.",
+    "source": "https://www.strzelce360.pl/artykul/12554,wianki-kawa-i-rozciagnie-w-centawie-dbaja-o-dobre-samopoczucie",
+    "hash": "947a6a8674818f866513dfe656fc849566c5f698"
   },
   {
     "title": "Why does the bank’s “comprehensive” offer mask hidden?",
