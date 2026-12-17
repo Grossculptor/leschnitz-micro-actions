@@ -1,5 +1,10 @@
 budget
 council
 eclipse
+hide
+invader
+loss
+plan
+sale
 storm
 town
