@@ -1,9 +1,17 @@
 budget
 council
+decision
+delay
+dolna
 eclipse
+environmental
 hide
 invader
+justice
+lake
 loss
+notice
+obwieszczenie
 plan
 sale
 storm
