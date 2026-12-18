@@ -9,10 +9,13 @@ hide
 invader
 needs
 nullified
+oppeln
 police
 process
 public
 purchase
+rebuilt
+ruins
 sacred
 settler
 styl
