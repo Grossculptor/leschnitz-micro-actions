@@ -1,5 +1,11 @@
 award
 control
+driven
+hide
+horse
 invader's
 mask
+scent
 taste
+tractors
+vanished
