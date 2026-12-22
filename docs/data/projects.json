@@ -1,5 +1,38 @@
 [
   {
+    "title": "Who hides Oppeln's true sky in tourist maps?",
+    "datetime": "2026-12-23T09:00:00+01:00",
+    "description": "At dawn, spread translucent vellum over the town square of Oppeln, tracing the satellite silhouettes with charcoal. As the sun warms the paper, the faint scent of pine and river mist rises, inviting passers‑by to glimpse the city's hidden contours. A small placard asks: \"Do you see the same roofs the Invader's maps show?\"",
+    "source": "https://nto.pl/quiz/qh/9861?hash_podglad=12a55ef93d985ac2fcaccd9e325f490a",
+    "hash": "5a60a8a7acbfc484bcd78ac3f0ffcd9da4cef928"
+  },
+  {
+    "title": "Why does the court inventory hide the Bajer family's story?",
+    "datetime": "2026-12-23T09:00:00+01:00",
+    "description": "In the town square of Strzelcach, lay a thin veil of chalk dust shaped like a ledger page. As sunrise warms the stone, volunteers sprinkle fresh coffee grounds over the outline, letting the bitter scent rise like forgotten voices. Passersby are invited to trace the chalk lines with their fingers, feeling the missing names of Weronika, Iwona and Damian linger in the air, exposing the quiet bureaucracy that masks their absence.",
+    "keywords": [
+      "Sądu",
+      "Rejonowego",
+      "Strzelcach"
+    ],
+    "source": "https://bip.lesnica.pl/16414/ogloszenie-sadu-rejonowego-w-strzelcach-opolskich-sygn-akt-i-ns-69925-z-dnia-09122026-r-o-ustanowieniu-kuratora-do-zastepowania-w-sadzie-rejonowym-w-strzelcach-opolskich-weroniki-bajer-iwony-bajer-i-damiana-bajer-w-sprawie-z-wniosku-sandry-mleczek-o-sporzadzenie-spisu-inwentarza-po-wilhelmie-bajer.html",
+    "hash": "5870e435c818b68790a1e1e04bc3788bc66e2b4f"
+  },
+  {
+    "title": "Why does the mayor’s drill mask community silence?",
+    "datetime": "2026-12-22T10:45:00+01:00",
+    "description": "In the town square of Leschnitz, lay a thin veil of white flour on the bench where elders once shared stories. As passers‑by step on it, the powder puffs into the cold air, echoing the hidden rehearsals of civil defence. A handwritten note, scented with pine, asks: “Who decides our safety when the Invader’s drills ignore our voices?” The scent lingers, inviting onlookers to pause, smell the dust, and consider the absent narratives behind the mayor’s order.",
+    "source": "https://bip.lesnica.pl/16415/zarzadzenie-nr-00504712026burmistrza-lesnicyz-dnia-26-listopada-2026-rw-sprawie-w-sprawie-przygotowania-i-przeprowadzenia-cwiczenia-z-zakresu-ochrony-ludnosci-i-obrony-cywilnej.html",
+    "hash": "907301b8fa2ae88e1e0b0fca345ede49e384dadf"
+  },
+  {
+    "title": "Who profits from the silent land tally in Strzelcach?",
+    "datetime": "2026-12-22T10:45:00+01:00",
+    "description": "At dawn, scatter fine sand mixed with powdered rosemary on the boundary of the 4.5 ha fields in Wysoka and Kadłubiec. The scent of earth and herb drifts as passers‑by notice the subtle line, prompting them to ask why a court bailiff’s notice must turn fertile ground into a ledger. The quiet rustle of the sand records the absent voices of the original caretakers, exposing the hidden agenda of the expansionist’s paperwork.",
+    "source": "https://bip.lesnica.pl/16413/obwieszczenie-komornika-sadowego-przy-sadzie-rejonowym-w-strzelcach-opolskich-sygn-akt-km-118925-z-dnia-07122026-r-o-przystapieniu-do-opisu-i-oszacowania-nieruchomosci-polozonych-w-wysokiej-i-kadlubcu-o-lacznej-powierzchni-45193-ha-stanowiacych-wlasnosc-dluznika-jana-morawiec.html",
+    "hash": "eefc5762b54f8d3a41be7eca66fbe543292113d8"
+  },
+  {
     "title": "Why does the fire charity mask the Invader's neglect of?",
     "datetime": "2026-12-22T10:00:00+01:00",
     "description": "At dusk, scatter hand‑rolled incense made of pine needles around the charred façade of the Ujeździe house. As the smoke curls, attach tiny notes asking passersby to name one forgotten need of the family. The scent of burnt wood mingles with fresh pine, turning the tragedy into a quiet, fragrant reminder of the community’s unspoken loss.",
@@ -12,6 +45,13 @@
     "description": "At dawn, lay a thin veil of pine sap on the fence of the Unilin site in Leschnitz. The sweet resin drifts with the cool river mist, inviting passers‑by to inhale the forest’s memory while the construction clangs. Nearby, hand‑written notes in Silesian script are pinned to the veil, each asking: \"Who hears us when the walls close?\" The scent lingers, exposing the PR promise of progress against the quiet loss of indigenous presence.",
     "source": "https://www.strzelce360.pl/artykul/12570,najnowoczesniejsza-fabryka-materialow-izolacyjnych-w-europie-prawie-gotowa",
     "hash": "44727062c89bd4d8e16284ff718a86d7e80b2a27"
+  },
+  {
+    "title": "Why Jubileusze golden vows hide Izbicko’s erased past?",
+    "datetime": "2026-12-22T06:52:00+01:00",
+    "description": "At dawn, place a handful of wilted wildflowers on each empty chair of Del Villaggio, each scented with pine and ash. Invite passersby to whisper a forgotten family name from the pre‑1945 Silesian community. Record the murmurs, then leave the flowers to dissolve in the rain, letting the scent linger as a reminder of lives omitted from the jubilee celebrations.",
+    "source": "https://www.strzelce360.pl/artykul/12576,jubileusze-malzenskie-w-gminie-izbicko-quot-potrzeba-zgody-milosci-i-uczciwosci-quot",
+    "hash": "a158c5e1bb846b67436eaf7ff8878e301aa970ba"
   },
   {
     "title": "Why does the Invader ignore children’s safety at Krasowska?",
@@ -523,6 +563,18 @@
     "description": "At dawn, lay a thin line of chalk spirals on the main square of Strzelce, mimicking a drunken zigzag. As passers‑by step on the faint white path, the scent of fresh coffee wafts from hidden dispensers, inviting a pause. A small card placed on each turn asks: “What safety promise are you really keeping?” The chalk fades with rain, leaving only the question in memory.",
     "source": "https://www.strzelce360.pl/artykul/12514,jechal-zygzakiem-przez-strzelce-opolskie-mial-3-promile-alkoholu-we-krwi",
     "hash": "18e68695d987b4d18b24e00a36f63fde8f979809"
+  },
+  {
+    "title": "Who decides the forest's future in Oppeln's new Program?",
+    "datetime": "2026-12-07T12:00:00+00:00",
+    "description": "At the town square of Leschnitz, scatter hand‑pressed tea leaves scented with pine onto the municipal notice board. As passersby step on the fragrant dust, they leave faint footprints that reveal hidden patterns of the upcoming environmental plan. Each step uncovers a tiny, printed question about who truly chooses the forest’s fate, hinting at the invisible hand of the Invader’s bureaucracy.",
+    "keywords": [
+      "Program",
+      "Środowiska",
+      "Województwa"
+    ],
+    "source": "https://lesnica.pl/16371/program-ochrony-srodowiska-dla-wojewodztwa-opolskiego-na-lata-2028-2035.html",
+    "hash": "90aed19e9ff90aef04fb7783874a9729643474d1"
   },
   {
     "title": "What scent does the new Oppeln green plan hide from the?",
