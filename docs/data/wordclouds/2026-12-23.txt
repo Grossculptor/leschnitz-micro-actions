@@ -1,5 +1,7 @@
+awards
 bajer
 court
+cultural
 cut
 decision
 family's
@@ -8,11 +10,15 @@ hides
 inventory
 local
 maps
+mask
+narratives
 oppeln's
+settler
 silence
 sky
 story
 tourist
 trees
 true
+used
 voices
