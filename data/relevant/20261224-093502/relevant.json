@@ -1,0 +1,30 @@
+[
+  {
+    "source": "https://nto.pl/rss/nowatrybunaopolska.xml",
+    "link": "https://nto.pl/quiz/qh/10723?hash_podglad=02953e54f20dec7a5c7df3bf85ef6fa3",
+    "title": "Glaskule na kristbaumie, czyli Boże Narodzenie na Śląsku [QUIZ]",
+    "summary": "Boże Narodzenie w domu na Śląsku to okazja do nauki wielu sł&oacute;wek z godki śląskiej. Znasz je? Zdasz nasz quiz na piątkę? Pytania do quizu pomogła ułożyć Dorota Wons, regionalistka z Zębowic, autorka &bdquo;Rolniczego słownika gwarowego&quot;.",
+    "content": "Boże Narodzenie w domu na Śląsku to okazja do nauki wielu sł&oacute;wek z godki śląskiej. Znasz je? Zdasz nasz quiz na piątkę? Pytania do quizu pomogła ułożyć Dorota Wons, regionalistka z Zębowic, autorka &bdquo;Rolniczego słownika gwarowego&quot;.",
+    "published": "2026-12-24T05:15:02+01:00",
+    "id": "b32f88d757d3c56cc0b24c3ac8fd4536a58ffbe4",
+    "preselect": true,
+    "places_german": [
+      "Zębowic (Zembau)"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12582,seniorzy-z-powiatu-strzeleckiego-spotkali-sie-przy-swiatecznych-stolach",
+    "title": "Seniorzy z powiatu strzeleckiego spotkali się przy świątecznych stołach",
+    "summary": "Ponad pół tysiąca seniorów uczestniczyło w licznych spotkaniach opłatkowych, zorganizowanych przez Polski Związek Emerytów i Rencistów w Strzelcach Opolskich.",
+    "content": "Ponad pół tysiąca seniorów uczestniczyło w licznych spotkaniach opłatkowych, zorganizowanych przez Polski Związek Emerytów i Rencistów w Strzelcach Opolskich.",
+    "published": "2026-12-24T06:14:00+01:00",
+    "id": "df1d70f3c5535d934d9333302f5cc29b7701cbe0",
+    "preselect": true,
+    "places_german": [
+      "Gross Strehlitz"
+    ],
+    "classified_by": "llm"
+  }
+]
