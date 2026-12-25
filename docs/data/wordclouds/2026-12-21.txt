@@ -6,10 +6,12 @@ decree
 exhibit
 faska
 felling
+fragrant
 hidden
 holiday
 ignore
 invader
+invader's
 kadłubie
 krasowska
 legacy
@@ -21,6 +23,7 @@ mute
 palace
 permit
 piotrówki
+police
 praise
 public
 ranking
@@ -36,4 +39,5 @@ tree
 trees
 trial
 ujazd
+veil
 view
