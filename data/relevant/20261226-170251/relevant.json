@@ -1,0 +1,29 @@
+[
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12591,jerzy-kaufmann-slaski-multitasker-pisze-spiewa-komponuje-a-nawet-rysuje",
+    "title": "Jerzy Kaufmann - śląski multitasker. Pisze, śpiewa, komponuje, a nawet rysuje",
+    "summary": "Jego twórczość wyrasta korzeniami jak drzewo ze śląskiej ziemi i historii przodków. Przepełnia ją nostalgia za przeszłością, zamiłowanie do spisywania i wyśpiewywania na nowo starych opowieści o miejscach i postaciach, które przeminęły.",
+    "content": "Jego twórczość wyrasta korzeniami jak drzewo ze śląskiej ziemi i historii przodków. Przepełnia ją nostalgia za przeszłością, zamiłowanie do spisywania i wyśpiewywania na nowo starych opowieści o miejscach i postaciach, które przeminęły.",
+    "published": "2026-12-26T06:25:00+01:00",
+    "id": "15898d577f299edacfbfcef0a0faaa7c1890914f",
+    "preselect": true,
+    "places_german": [],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12579,rok-temu-odwiedzily-ja-tysiace-osob-zywa-szopka-znow-w-jaryszowie",
+    "title": "Rok temu odwiedziły ją tysiące osób. Żywa szopka znów w Jaryszowie",
+    "summary": "Jaryszów już po raz czwarty zaprasza do odwiedzenia żywej szopki, która będzie dostępna w okresie świątecznym. W zeszłym roku okazała się prawdziwym hitem: przyciągnęła kilka tysięcy osób z niemal całego regionu. Spotkanie ze zwierzętami to tylko jedna z atrakcji.",
+    "content": "Jaryszów już po raz czwarty zaprasza do odwiedzenia żywej szopki, która będzie dostępna w okresie świątecznym. W zeszłym roku okazała się prawdziwym hitem: przyciągnęła kilka tysięcy osób z niemal całego regionu. Spotkanie ze zwierzętami to tylko jedna z atrakcji.",
+    "published": "2026-12-23T06:04:00+01:00",
+    "id": "775d839e5a1adec7cd8344d1cb7a27d642769ff9",
+    "preselect": true,
+    "places_german": [
+      "Jaryszów (Järischau)",
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  }
+]
