@@ -1,10 +1,10 @@
 {
-  "finished_at": "2026-12-26T00:43:09.813086+00:00",
+  "finished_at": "2026-12-26T09:11:51.735950+00:00",
   "model": "openai/gpt-oss-120b",
   "validation_mode": "shadow",
   "feeds": 5,
-  "scraped": 15,
-  "preselected": 9,
+  "scraped": 17,
+  "preselected": 11,
   "relevant": 1,
   "classified_by_heuristic": 0,
   "generated_ok": 1,
@@ -13,6 +13,6 @@
   "quarantined_this_run": 0,
   "awaiting_retry": 0,
   "suppressed_total": 894,
-  "total_items": 3577,
-  "newest_item": "2026-12-25T13:07:00+01:00"
+  "total_items": 3578,
+  "newest_item": "2026-12-26T06:34:00+01:00"
 }
