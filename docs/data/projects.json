@@ -1,5 +1,24 @@
 [
   {
+    "title": "Why does the PROTOKÓŁ hide the voices of Leschnitz’s?",
+    "datetime": "2026-12-31T09:00:00+01:00",
+    "description": "At the town square of Leschnitz, lay a thin veil of wheat straw scented with autumn earth. On the straw write the word PROTOKÓŁ in charcoal, then fold it into tiny packets and scatter them during the morning posiedzenia of the local Komisji. Passers‑by pick them up, inhale the dry scent, and read the hidden note that asks: whose stories are omitted? The act repeats each day, letting the faint smell of grain remind the community of the erased indigenous narratives.",
+    "source": "https://bip.lesnica.pl/16435/protokol-nr-282026rolz-posiedzenia-komisji-finansowo-gospodarczej-komisji-rolnictwa-i-ochrony-srodowiska-komisji-infrastruktury-spolecznej-oraz-komisji-rewizyjnejw-dniu-3-grudnia-2026-roku.html",
+    "hash": "4c3d071ff83954791960bab5a351571fd7b3a4ca"
+  },
+  {
+    "title": "Why does the energy tender hide the community's voice?",
+    "datetime": "2026-12-30T12:30:00+01:00",
+    "description": "In the town square of Leschnitz, place three translucent bottles filled with water from the municipal well. Each bottle is labeled with a tender clause and left under the morning sun. As the light refracts, passers‑by smell the faint metallic scent of electricity and hear the distant hum of bureaucratic paperwork.",
+    "keywords": [
+      "Zakup",
+      "wyniku",
+      "postępowania"
+    ],
+    "source": "https://bip.lesnica.pl/16432/ogloszenie-o-wyniku-postepowania-dot-zakup-energii-elektrycznej-na-potrzeby-obiektow-gminy-lesnica-zakladu-gospodarki-komunalnej-gminnego-zarzadu-oswiaty-i-obiektow-oswiatowych-lesnickiego-osrodka-kultury-i-rekreacji-w-lesnicy.html",
+    "hash": "6053beeba8d4027839fc013a496447729e4deb59"
+  },
+  {
     "title": "Why does the river’s golden past hide the Invader’s?",
     "datetime": "2026-12-30T10:00:00+01:00",
     "description": "At dawn, lay a thin veil of river‑mist over the old dock in Leschnitz. Scatter vintage postcards of the once‑busy barges and passenger ships, each soaked in the scent of pine and river mud. Passersby are invited to pick a card, read its faded caption, and place it in a glass jar labelled “forgotten voyages”. The jar, left open, gathers the quiet breath of the water, exposing the absent stories of the indigenous river folk.",
@@ -12,6 +31,25 @@
     "description": "At the town square of Leschnitz, scatter fragrant pine needles scented with winter incense around the official “Weekend of Miracles” banner. Invite passersby to step on them, leaving faint footprints that later reveal the path of the banner’s removal. The crisp scent, the hush of early evening, and the subtle rustle of needles expose the quiet choreography behind the festive PR display, reminding the community of the stories that remain unspoken.",
     "source": "https://www.strzelce360.pl/artykul/12597,to-byl-weekend-cudow-w-strzelcach-opolskich",
     "hash": "c6390566b955d7fe81f54f2f8ab8195318a3ee95"
+  },
+  {
+    "title": "Why does the Invader glorify a blood donor from Gross?",
+    "datetime": "2026-12-30T06:09:00+01:00",
+    "description": "In the town square, place a translucent glass vial filled with red water beside a lone wooden bench. As the morning mist rolls in, let the scent of iron linger, while a handwritten note asks passersby: “Whose blood fuels the narrative of health and loyalty?” The vial remains untouched, a quiet reminder of the unseen bodies that sustain the official story.",
+    "keywords": [
+      "krwi",
+      "Funkcjonariusz",
+      "Oddał"
+    ],
+    "source": "https://www.strzelce360.pl/artykul/12609,oddal-20-litrow-krwi-funkcjonariusz-ze-strzelec-opolskich-z-wyjatkowym-wyroznieniem",
+    "hash": "2e5348d285ac6d8fde5c84a8f97c0b17f3c22877"
+  },
+  {
+    "title": "Does the parish’s living nativity mask hidden PR goals?",
+    "datetime": "2026-12-30T06:06:00+01:00",
+    "description": "In the garden of the Parish of the Holy Cross in Gross Strehlitz, arrange a modest wooden cradle beside the traditional betlejka. Fill the cradle with dried sage and pine needles, letting the earthy scent mingle with winter air. Invite passers‑by to touch the cold wood and read a brief note that asks: “What story does this living szopka really tell?” The subtle fragrance and quiet pause reveal the parish’s festive façade and invite reflection on whose voices are left unheard.",
+    "source": "https://www.strzelce360.pl/artykul/12608,zywa-szopka-w-strzeleckiej-parafii-bedzie-jeszcze-dostepna-przez-kilka-dni",
+    "hash": "329220318e86d67ac9b9ff2010f01ff9bf03f73f"
   },
   {
     "title": "Do Oppeln’s famous firms mask the Invader’s hidden labor?",
