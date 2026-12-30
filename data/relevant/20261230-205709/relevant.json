@@ -1,0 +1,48 @@
+[
+  {
+    "source": "https://nto.pl/rss/nowatrybunaopolska.xml",
+    "link": "https://nto.pl/hitler-zdecydowal-o-losie-polski-na-stacji-kolejowej-pod-opolem-przyjechal-tutaj-pociagiem/ar/c1-17442535",
+    "title": "Hitler zdecydował o losie  Polski na stacji kolejowej pod Opolem. Przyjechał tutaj pociągiem",
+    "summary": "Dworzec kolejowy w Jełowej stoi dzisiaj zamknięty na cztery spusty. Taki jest los wielu małych prowincjonalnych stacji. Ale stacja w dawnym Ilnau miała sw&oacute;j udział w wielkiej historii, niestety ponurej dla Polski. To najprawdopodobniej w Jełowej Adolf Hitler podjął decyzję w sprawie dalszych los&oacute;w Polski tuż po wybuchu II wojny światowej.",
+    "content": "Dworzec kolejowy w Jełowej stoi dzisiaj zamknięty na cztery spusty. Taki jest los wielu małych prowincjonalnych stacji. Ale stacja w dawnym Ilnau miała sw&oacute;j udział w wielkiej historii, niestety ponurej dla Polski. To najprawdopodobniej w Jełowej Adolf Hitler podjął decyzję w sprawie dalszych los&oacute;w Polski tuż po wybuchu II wojny światowej.",
+    "published": "2026-12-30T20:17:23+01:00",
+    "id": "98cf40f62ffbeaab10e7838c292307aca7ca77af",
+    "preselect": true,
+    "places_german": [
+      "Ilnau",
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://bip.lesnica.pl/rss/2025/rejestr-zmian-strony.html",
+    "link": "https://bip.lesnica.pl/16431/ogloszenie-o-wyniku-postepowania-dot-zaspokajanie-niezbednych-potrzeb-zyciowych-osob-i-rodzin-poprzez-zapewnienie-dowozu-dla-osob-z-ograniczona-mobilnoscia.html",
+    "title": "Ogłoszenie o wyniku postępowania dot.: \"Zaspokajanie niezbędnych potrzeb życiowych osób i rodzin poprzez zapewnienie dowozu dla osób z ograniczoną mobilnością\"",
+    "summary": "",
+    "content": "",
+    "published": "2026-12-30T11:43:48+01:00",
+    "id": "8290f9de9e5ddb1d9cf4fbf1c050ae49875fd7f7",
+    "preselect": true,
+    "places_german": [
+      "Leschnitz",
+      "Gross Strehlitz",
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  },
+  {
+    "source": "https://www.strzelce360.pl/rss/articles/pl",
+    "link": "https://www.strzelce360.pl/artykul/12598,ksiegowosc-online-w-malej-firmie-czy-da-sie-obejsc-bez-wizyt-w-biurze",
+    "title": "Księgowość online w małej firmie. Czy da się obejść bez wizyt w biurze?",
+    "summary": "Segregator pod pachą i wizyta u księgowej na początku miesiąca to dla wielu przedsiębiorców ze Strzelec Opolskich stały rytuał. Coraz częściej można go zastąpić kilkoma kliknięciami. Jak wygląda księg",
+    "content": "Segregator pod pachą i wizyta u księgowej na początku miesiąca to dla wielu przedsiębiorców ze Strzelec Opolskich stały rytuał. Coraz częściej można go zastąpić kilkoma kliknięciami. Jak wygląda księg",
+    "published": "2026-12-27T20:17:00+01:00",
+    "id": "6a1ff6e5bc20a9689228adcff00c1fb38a28d786",
+    "preselect": true,
+    "places_german": [
+      "Groß Strehlitz",
+      "Oppeln"
+    ],
+    "classified_by": "llm"
+  }
+]
