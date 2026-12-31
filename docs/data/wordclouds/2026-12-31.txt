@@ -1,6 +1,8 @@
 civic
 cost
+cut
 deal
+decision
 energy
 gas
 hide
@@ -11,8 +13,10 @@ neglect
 ogłoszenie
 protokół
 saintly
+settlement
 silence
 tender
+trees
 true
 village
 visitor
