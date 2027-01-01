@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-31T19:11:07.354988+00:00",
+  "finished_at": "2027-01-01T01:44:32.230728+00:00",
   "model": "openai/gpt-oss-120b",
   "validation_mode": "shadow",
   "feeds": 5,
@@ -13,6 +13,6 @@
   "quarantined_this_run": 0,
   "awaiting_retry": 0,
   "suppressed_total": 894,
-  "total_items": 3602,
-  "newest_item": "2026-12-31T14:00:00+01:00"
+  "total_items": 3603,
+  "newest_item": "2027-01-02T09:00:00+01:00"
 }
